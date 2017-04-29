@@ -7,6 +7,20 @@
  - Shelves
  - Desk
  - Composer
- - Growing units
+ - Food Growing units
  - Fridge (for samples and food)
+ - Door
+ - Airlock (need to separate microbe area?)
+ - Air inlet
+ - Chemical analysis machine
+ - Chemical pack (for supplying machines)
+ - Centrifuge (before chemical analysis)
+ - Blender
+ - Microscope
+ - Microbe grow box
+ - Chemical/bio disposal
+ - TV + games console
+ - Cooker
+ - Sofa
+ - Exercise machine
  - 
