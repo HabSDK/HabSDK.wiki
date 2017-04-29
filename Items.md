@@ -6,7 +6,7 @@
  - Cupboard
  - Shelves
  - Desk
- - Composer
+ - Composter
  - Food Growing units
  - Fridge (for samples and food)
  - Door
