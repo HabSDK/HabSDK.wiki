@@ -1,26 +1,26 @@
 ## List of Items
 
- - Bed - 2.0 x 0.75
- - Toilet - 0.5x0.75 + 0.5x0.5
- - Sink
- - Cupboard
- - Shelves
+ - ✓ Bed - 2.0 x 0.75
+ - ✓ Toilet - 0.5x0.75 + 0.5x0.5
+ - ✓ Sink
+ - ✓ Cupboard
+ - ✓ Shelves
  - Desk
- - Composter
- - Food Growing units
- - Fridge (for samples and food)
- - Door
+ - ✓ Composter
+ - ✓ Food Growing units
+ - ✓ Fridge (for samples and food)
+ - ✓ Door
  - Airlock (need to separate microbe area?)
- - Air inlet
- - Chemical analysis machine
+ - ✓ Air inlet
+ - ✓ Chemical analysis machine
  - Chemical pack (for supplying machines)
- - Centrifuge (before chemical analysis)
+ - ✓ Centrifuge (before chemical analysis)
  - Blender
- - Microscope
+ - ✓ Microscope
  - Microbe grow box
  - Chemical/bio disposal
- - TV + games console
- - Cooker
- - Sofa
- - Exercise machine
+ - ✓ TV + games console
+ - ✓ Cooker
+ - ✓ Sofa
+ - ✓ Exercise machine
  - 
