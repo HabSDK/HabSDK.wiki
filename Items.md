@@ -18,7 +18,7 @@
  - Blender
  - ✓ Microscope
  - Microbe grow box
- - Chemical/bio disposal
+ - ✓ Chemical/bio disposal
  - ✓ TV + games console
  - ✓ Cooker
  - ✓ Sofa
